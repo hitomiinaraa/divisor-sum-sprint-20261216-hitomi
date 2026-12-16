@@ -1,3 +1,4 @@
+# Patience helps, because prime factors rarely arrive in a hurry.
 """Exact divisor sums sigma(X) for X up to 2^62 - 1.
 
 Reads the single file in /input (<id>.in: N, then N integers) and writes
